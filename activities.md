@@ -17,7 +17,11 @@ May 2024 — [Interview with the Irish Times](https://www.irishtimes.com/world/e
 
 #### Conferences
 
-August 2025 — Presenter, General Conference 2024 (Thessaloniki)<br>European Consortium for Political Research (ECPR) (_forthcoming_)
+September 2026 — Discussant & Presenter, Swedish Political Science Conference (Västerås) (_forthcoming_)<br>Swedish Political Science Association (SWEPSA)
+
+September 2026 — Presenter, General Conference 2026 (Kraków) (_forthcoming_)<br>European Consortium for Political Research (ECPR)
+
+August 2025 — Panel Chair & Presenter, General Conference 2024 (Thessaloniki)<br>European Consortium for Political Research (ECPR)
 
 August 2024 — Presenter, General Conference 2024 (Dublin)<br>European Consortium for Political Research (ECPR)
 
@@ -35,7 +39,7 @@ Düsseldorf Party Research Institute (PRUF) & Universität Düsseldorf
 
 November 2022 — Presenter, 46th Annual Conference of the IASGP<br>Intl Assoc for the Study of German Politics & Universität Düsseldorf
 
-August 2022 — Presenter, Summer School of the ECPR Standing Group on Political Parties<br>Aarhus University & European Consortium for Political Research (ECPR)
+August 2022 — Participant, Summer School of the ECPR Standing Group on Political Parties<br>Aarhus University & European Consortium for Political Research (ECPR)
 
 December 2020 — Presenter, 2. Interdisziplinäre Graduiertenkonferenz<br>DocColloq & Universität Trier (online)
 
