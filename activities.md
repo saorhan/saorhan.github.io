@@ -17,7 +17,7 @@ May 2024 — [Interview with the Irish Times](https://www.irishtimes.com/world/e
 
 #### Conferences
 
-September 2026 — Discussant & Presenter, Swedish Political Science Conference (Vasteras) (_forthcoming_)<br>Swedish Political Science Association (SWEPSA)
+September 2026 — Discussant & Presenter, Swedish Political Science Conference (Västerås) (_forthcoming_)<br>Swedish Political Science Association (SWEPSA)
 
 September 2026 — Presenter, General Conference 2026 (Kraków) (_forthcoming_)<br>European Consortium for Political Research (ECPR)
 
