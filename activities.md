@@ -8,7 +8,7 @@ layout: default
 2018 – 2025 –	Research Assistant at the Department of Politics<br>
 	Europa-Universität Flensburg
 
-2014 – 2016 –	Student Assistant at International Relations Department<br>
+2014 – 2016 –	Student Assistant at the International Relations Department<br>
 		Koç University
 
 #### Outreach
