@@ -13,15 +13,15 @@ layout: default
 
 #### Outreach
 
-November 2026 - [Interview with Expresso](https://expresso.pt/europa/2026-11-27-um-momento-de-atravessar-o-rubicao-declaracoes-de-frederiksen-sobre-grande-substituicao-abrem-crise-entre-socialistas-europeus-db6b9fc7) on immigration discourse of Danish Social Democrats and Mette Frederiksen's use of 'the great replacement' concept
+November 2026 — [Interview with Expresso](https://expresso.pt/europa/2026-11-27-um-momento-de-atravessar-o-rubicao-declaracoes-de-frederiksen-sobre-grande-substituicao-abrem-crise-entre-socialistas-europeus-db6b9fc7) on immigration discourse of Danish Social Democrats and Mette Frederiksen's use of 'the great replacement' concept
 
 May 2024 — [Interview with the Irish Times](https://www.irishtimes.com/world/europe/2024/05/29/how-denmarks-social-democrats-stole-far-right-thunder-on-migration/) on Danish Social Democrats, their immigration policies and the 2024 European Elections
 
 #### Conferences
 
-September 2026 — Discussant & Presenter, Swedish Political Science Conference (Västerås) (_forthcoming_)<br>Swedish Political Science Association (SWEPSA)
+September 2026 — Discussant & Presenter, Swedish Political Science Conference (Västerås)<br>Swedish Political Science Association (SWEPSA)
 
-September 2026 — Presenter, General Conference 2026 (Kraków) (_forthcoming_)<br>European Consortium for Political Research (ECPR)
+September 2026 — Presenter, General Conference 2026 (Kraków)<br>European Consortium for Political Research (ECPR)
 
 August 2025 — Panel Chair & Presenter, General Conference 2024 (Thessaloniki)<br>European Consortium for Political Research (ECPR)
 
