@@ -10,6 +10,6 @@ Previously, I obtained an M.A. in European Studies (from EUF) and a B.A. in Inte
 
 #### Latest Publication(s) & Updates
 
-November 2026 - [Interview with Expresso] (https://expresso.pt/europa/2026-11-27-um-momento-de-atravessar-o-rubicao-declaracoes-de-frederiksen-sobre-grande-substituicao-abrem-crise-entre-socialistas-europeus-db6b9fc7) on immigration discourse of Danish Social Democrats and Mette Frederiksen's use of 'the great replacement' concept
+November 2026 - [Interview with Expresso](https://expresso.pt/europa/2026-11-27-um-momento-de-atravessar-o-rubicao-declaracoes-de-frederiksen-sobre-grande-substituicao-abrem-crise-entre-socialistas-europeus-db6b9fc7) on immigration discourse of Danish Social Democrats and Mette Frederiksen's use of 'the great replacement' concept
 
 Orhan, S. A. (2025). [From dissent to cohesion: Immigration policy shift and intra-party dynamics in the Danish Social Democratic Party.](https://doi.org/10.1177/13540688241234785) _Party Politics 31_(3), 537-548.
