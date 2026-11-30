@@ -13,7 +13,7 @@ layout: default
 
 #### Outreach
 
-November 2026 - [Interview with Expresso] (https://expresso.pt/europa/2026-11-27-um-momento-de-atravessar-o-rubicao-declaracoes-de-frederiksen-sobre-grande-substituicao-abrem-crise-entre-socialistas-europeus-db6b9fc7) on immigration discourse of Danish Social Democrats and Mette Frederiksen's use of 'the great replacement' concept
+November 2026 - [Interview with Expresso](https://expresso.pt/europa/2026-11-27-um-momento-de-atravessar-o-rubicao-declaracoes-de-frederiksen-sobre-grande-substituicao-abrem-crise-entre-socialistas-europeus-db6b9fc7) on immigration discourse of Danish Social Democrats and Mette Frederiksen's use of 'the great replacement' concept
 
 May 2024 — [Interview with the Irish Times](https://www.irishtimes.com/world/europe/2024/05/29/how-denmarks-social-democrats-stole-far-right-thunder-on-migration/) on Danish Social Democrats, their immigration policies and the 2024 European Elections
 
